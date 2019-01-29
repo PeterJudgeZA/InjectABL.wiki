@@ -15,7 +15,7 @@ Contained in that statement is the statement _"the object does not manage it's i
 
 There are 3 main injection patterns: constructor, method and property injection. We assume that constructor injection is intended for mandatory dependencies, and method and property injection is for optional dependencies.
 
-Another good description of dependency injection is on the [Ninject site](http://wiki.github.com/enkari/ninject/dependency-injection-by-hand).
+Another good description of dependency injection is on the [Ninject site](https://github.com/ninject/Ninject/wiki/Dependency-Injection-By-Hand).
 
 What's an Inversion of Control (IoC) container?
 -----------------------------------------------
